@@ -1,0 +1,62 @@
+# Compiled class files & Maven build
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/MavenWrapperDownloader.java
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.eclipse/
+.settings/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Environment variables & sensitive files
+.env
+application-*.yml
+application-*.properties
+!application.yml
+!application.properties
+
+# Test reports
+test-results/
+jacoco.exec
+coverage/
+
+# Spring Boot specific
+spring-boot.log
+
+# Local database files (if using H2, etc.)
+*.db
+*.h2.db
+
+# Build artifacts
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
